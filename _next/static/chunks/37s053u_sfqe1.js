@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,785160,e=>{"use strict";e.S([594092,"loadCaseMindmapAction,f"])},594092,e=>{"use strict";var a=e.i(95187);let c=(0,a.createServerReference)("40e1c70a501f20dcd1370aa76902f3da3813606b46",a.callServer,void 0,a.findSourceMapURL,"loadCaseMindmapAction");e.s(["f",0,c])}]);

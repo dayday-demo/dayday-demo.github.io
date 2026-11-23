@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,586231,e=>{"use strict";var a=e.i(95187);let c=(0,a.createServerReference)("6076d7b6b73b7aa8faa7f67c6a38fc558d6eb35fce",a.callServer,void 0,a.findSourceMapURL,"loadCaseDetailBundleAction");e.s(["loadCaseDetailBundleAction",0,c],586231)}]);

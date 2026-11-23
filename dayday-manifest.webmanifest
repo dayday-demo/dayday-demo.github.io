@@ -1,0 +1,25 @@
+{
+  "id": "/demo/finance",
+  "name": "DayDay 一鍵財報系統",
+  "short_name": "DayDay",
+  "description": "社區收費、收款、入帳與財報系統",
+  "start_url": "/demo/finance",
+  "scope": "/demo/finance",
+  "display": "standalone",
+  "background_color": "#FF6B1A",
+  "theme_color": "#FF6B1A",
+  "icons": [
+    {
+      "src": "/dayday-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/dayday-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}

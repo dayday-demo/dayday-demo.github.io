@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,872786,o=>{"use strict";o.S([820911,"designateColumnFoldersAction,f"])}]);

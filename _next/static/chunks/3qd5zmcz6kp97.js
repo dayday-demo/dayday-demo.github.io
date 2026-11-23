@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,526289,e=>{"use strict";var c=e.i(95187);let a=(0,c.createServerReference)("00a2604e925a18ec64dc185c93aa68efc559c3011d",c.callServer,void 0,c.findSourceMapURL,"applyRecommendedTagsAction");e.s(["applyRecommendedTagsAction",0,a],526289)}]);

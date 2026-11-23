@@ -1,0 +1,37 @@
+<!doctype html>
+<!--
+  APPSTART01／APPSTART03（老闆 2026-10-04）：App 打開的等待頁。純靜態、不含任何資料、不靠程式載完。
+  Service Worker 在「整頁打開 /」時先端出這頁（見 public/sw.js handleLaunch），
+  這頁馬上換去 /?cc_boot=1 走原本的流程；瀏覽器會留著這頁的畫面，直到真畫面畫出來。
+  🔴 這個檔由 scripts/appstart01/genSplash.mjs 從 src/lib/pwa/appLoading.ts 產生，不要手改；
+     改了內容要把 public/sw.js 的 CACHE_VERSION 加一號。
+-->
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FFFFFF">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="robots" content="noindex">
+<meta http-equiv="refresh" content="0;url=/?cc_boot=1">
+<title>CheckCheck</title>
+<style>
+html, body { margin: 0; height: 100%; background: #FFFFFF; color-scheme: light; }
+.cc-load{position:fixed;inset:0;z-index:2147483000;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#FFFFFF;color-scheme:light;font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif;}
+.cc-load__mark{position:relative;width:88px;height:88px;}
+.cc-load__halo{position:absolute;left:50%;top:50%;width:176px;height:176px;margin:-88px 0 0 -88px;border-radius:50%;background:radial-gradient(circle closest-side,rgba(255,107,26,0.2) 0%,rgba(255,107,26,0.09) 45%,rgba(255,107,26,0) 72%);opacity:0.55;transform:scale(0.94);pointer-events:none;animation:cc-load-halo 2.2s ease-in-out infinite;}
+.cc-load__logo{position:relative;display:block;width:88px;height:88px;transform-origin:50% 50%;animation:cc-load-breathe 2.2s ease-in-out infinite;}
+.cc-load__text{margin:28px 0 0;font-size:20px;line-height:28px;font-weight:500;color:#374151;letter-spacing:0.06em;}
+@supports ((-webkit-background-clip:text) or (background-clip:text)){.cc-load__text{background:linear-gradient(100deg,#374151 0%,#374151 42%,#B4532A 50%,#374151 58%,#374151 100%);background-size:300% 100%;background-position:100% 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:cc-load-shine 4.4s ease-in-out infinite;}}
+@keyframes cc-load-breathe{0%,100%{transform:scale(1)}50%{transform:scale(1.03)}}
+@keyframes cc-load-halo{0%,100%{opacity:0.55;transform:scale(0.94)}50%{opacity:1;transform:scale(1.04)}}
+@keyframes cc-load-shine{0%{background-position:100% 0}45%,100%{background-position:0% 0}}
+@media (prefers-reduced-motion: reduce){.cc-load__halo,.cc-load__logo,.cc-load__text{animation:none !important;}}
+</style>
+</head>
+<body>
+<div class="cc-load" role="status" aria-live="polite"><div class="cc-load__mark" aria-hidden="true"><span class="cc-load__halo"></span><svg class="cc-load__logo" width="88" height="88" viewBox="-3 -3 114 114" aria-hidden="true"><defs><linearGradient id="cc-load-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#FF5A0A"/><stop offset="100%" stop-color="#FF8A2B"/></linearGradient><linearGradient id="cc-load-rib" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#fff"/><stop offset="100%" stop-color="#FFE9D2"/></linearGradient></defs><rect x="2" y="2" width="104" height="104" rx="24" fill="#0F1115"/><rect width="104" height="104" rx="24" fill="url(#cc-load-bg)"/><path d="M22 56 L42 76 L86 24" fill="none" stroke="#0F1115" stroke-width="12" stroke-linecap="round" stroke-linejoin="miter" transform="translate(3 3)"/><path d="M22 56 L42 76 L86 24" fill="none" stroke="url(#cc-load-rib)" stroke-width="12" stroke-linecap="round" stroke-linejoin="miter"/></svg></div><p class="cc-load__text" data-testid="app-loading-text">資料載入中…</p></div>
+<script>location.replace('/?cc_boot=1');</script>
+</body>
+</html>
